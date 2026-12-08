@@ -9,7 +9,7 @@ Launchpad Survival Study
 - Builder: Ernest Li
 - X handle: [@rillvela](https://x.com/rillvela)
 - GitHub repo: https://github.com/lcclicheng/launchpad-survival-study
-- Live demo: the repo itself (CLI tool) + the full live study in `examples/`; demo video: [VIDEO LINK — added after recording]
+- Live demo: the repo itself (CLI tool) + the full live study in `examples/`; demo video: https://www.youtube.com/watch?v=ygOuGVY1wWk
 
 ## One-line description
 Of all the pools created on Solana's launchpads, how many still have real liquidity 7 and 30 days later? A reproducible study, built on CoinGecko's megafilter, that answers by launchpad — with sample sizes printed next to every percentage and its own caveats flagged in the open.

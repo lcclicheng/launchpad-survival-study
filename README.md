@@ -21,7 +21,7 @@ is a different project from the Token Due-Diligence Agent (AI Agents
 track) and the LP Position Planner (Trading track) entered in the
 same hackathon.
 
-**Demo video:** [VIDEO LINK — added after recording]
+**Demo video:** https://www.youtube.com/watch?v=ygOuGVY1wWk
 
 ## Headline findings (live run, 8 Dec 2026, Analyst key)
 
